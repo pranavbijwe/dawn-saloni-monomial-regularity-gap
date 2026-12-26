@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact verifier for PACKAGER WIN #29: Dawn--Saloni Conjecture B (`conjgap`,
+"""Exact verifier for Dawn--Saloni Conjecture B (`conjgap`,
 arXiv:2612.35244v1).
 
 All computations over Z are exact (Python integers, bitmask semigroups,
